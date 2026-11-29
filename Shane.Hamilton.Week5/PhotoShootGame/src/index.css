@@ -1,0 +1,9 @@
+@import "tailwindcss";
+body{
+  background-image: url(/assets/images/forest_path_anime_background_by_wbd_d3l83r9-pre.jpg);
+  background-size: cover;
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px white;
+}
