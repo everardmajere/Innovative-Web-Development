@@ -1,0 +1,32 @@
+/* Load Tailwind CSS v4 utilities and base styles */
+@import "tailwindcss";
+
+/* Base dark-mode defaults so native browser controls (scrollbars, dropdowns) stay dark */
+@layer base {
+    html {
+        color-scheme: dark;
+    }
+
+    body{
+        @apply bg-slate-950 text-slate-100 antialiased;
+    }
+}
+
+/* Shared reusable utility classes for consistent dark-mode form controls and recipe badges */
+@layer components{
+    .form-label {
+        @apply mt-1 mb-1.5 block text-sm font-medium text-slate-200;
+    }
+
+    .form-input {
+        @apply w-full rounded-lg border border-slate-700 bg-slate-950 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500;
+    }
+
+    .form-button {
+        @apply rounded-lg border border-slate-700 bg-slate-800 px-3 py-2 text-xs font-medium text-slate-200 hover:bg-slate-700
+    }
+
+    .recipe-span{
+        @apply rounded-md bg-slate-900 px-2 py-1 ring-1 ring-slate-800
+    }
+}
