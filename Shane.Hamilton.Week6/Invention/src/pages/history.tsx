@@ -20,7 +20,7 @@ export function HistoryPage() {
                 <img
                     src="https://eyenetworks.no/wp-content/uploads/wifi-history.png"
                     className="self-center max-h-125"
-               / >
+               />
                 
             </div>
 
